@@ -211,3 +211,41 @@
 // }
 
 // Simple ATM Machine
+confirm("Welcome to the bank");
+
+// let balance = 5000;
+
+// let operation = prompt(
+//   "Here we are offering you some operations:\n1. Checkbalance\n2. Deposit\n3. Withdrawl"
+// );
+
+// switch (operation) {
+//   case "1": // Check balance
+//     alert("Your current balance is = " + balance);
+//     break;
+
+//   case "2": // Deposit
+//     let depositAmount = Number(prompt("How much you want to Deposit?"));
+//     if (depositAmount > 0) {
+//       balance += depositAmount;
+//       alert("Your updated balance is = " + balance);
+//     } else {
+//       alert("Invalid deposit amount!");
+//     }
+//     break;
+
+//   case "3": // Withdraw
+//     let withdrawAmount = Number(prompt("How much you want to Withdraw?"));
+//     if (withdrawAmount > 0 && withdrawAmount <= balance) {
+//       balance -= withdrawAmount;
+//       alert("Your updated balance is = " + balance);
+//     } else if (withdrawAmount > balance) {
+//       alert("Insufficient balance!");
+//     } else {
+//       alert("Invalid withdraw amount!");
+//     }
+//     break;
+
+//   default:
+//     alert("Enter a correct operation (1, 2, or 3)");
+// }
